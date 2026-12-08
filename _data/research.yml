@@ -1,10 +1,10 @@
 interests:
-  - title: Reinforcement Learning & LLM Post-Training
-    description: Learning from feedback to improve how language models reason, act, and refine their decisions over multiple turns.
   - title: LLM Serving & Inference Optimization
     description: Making LLM systems more efficient by understanding the trade-offs among cost, latency, and quality.
   - title: Agent Harness & Context Management
     description: Improving the systems around an agent, especially how it retains, compresses, and reuses context over long trajectories.
+  - title: Reinforcement Learning & LLM Post-Training
+    description: Learning from feedback to improve how language models reason, act, and refine their decisions over multiple turns.
 
 # The date is the project start date and determines its position on the timeline.
 projects:
